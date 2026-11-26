@@ -98,11 +98,11 @@
     "title": "Alfaiataria sem rigidez.",
     "tag": "TRABALHO",
     "category": "trabalho",
-    "image": "/assets/look-trabalho-20261126.webp",
-    "imageAlt": "Montagem digital de modelo com blazer e calça aveia, polo preta e tênis branco",
-    "desc": "Blazer e calça Palma em aveia, polo preta e tênis branco. O contraste da polo dá presença à alfaiataria clara em um visual para ambientes de trabalho com dress code casual.",
+    "image": "/assets/look-trabalho-suedine-20261126.webp",
+    "imageAlt": "Montagem digital de modelo com blazer e calça aveia, T-shirt Suedine preta de gola redonda e tênis branco",
+    "desc": "Blazer e calça Palma em aveia, T-shirt Suedine Pima Classic preta e tênis branco. O contraste da camiseta dá presença à alfaiataria clara em um visual para ambientes de trabalho com dress code casual.",
     "recommended": "Escritório casual, reuniões informais e almoço de trabalho.",
-    "styling": "Use o blazer aberto para valorizar o contraste da polo. O tênis mantém a proposta casual; confirme o dress code do seu ambiente.",
+    "styling": "Use o blazer aberto para valorizar o contraste da T-shirt preta de gola redonda. O tênis mantém a proposta casual; confirme o dress code do seu ambiente.",
     "colors": [
       "#d3c6ab",
       "#202020",
@@ -130,24 +130,25 @@
         "productId": "15978"
       },
       {
-        "name": "Polo Piquet Pima Friso — Preto",
-        "url": "https://www.foxtonbrasil.com.br/polo-piquet-pima-friso-preto-7-11262-0013/p",
-        "image": "/assets/polo-2.jpg",
-        "sourceImage": "https://foxton.vtexassets.com/arquivos/ids/653437/711262_0013_2-POLO-PIQUET-PIMA-FRISO.jpg?v=639250457605970000",
+        "name": "Camiseta Suedine Pima Classic — Preto",
+        "url": "https://www.foxtonbrasil.com.br/camiseta-suedine-pima-classic-preto-7-07271-0013/p",
+        "image": "/assets/suedine-preta-20261126.jpg",
+        "sourceImage": "https://foxton.vteximg.com.br/arquivos/ids/605871/707271_0013_1-TSHIRT-SUEDINE-PIMA-CLASSIC.jpg?v=638778421015370000",
         "color": "Preto",
-        "composition": "96% Algodao 4% Elastano",
-        "description": "Piquet com algodão e elastano, em preto para contrastar com a alfaiataria clara.",
-        "price": 358.4,
-        "listPrice": 448,
+        "composition": "100% Algodão",
+        "description": "T-shirt em algodão Pima, com toque liso e macio e gola redonda. A base preta contrasta com a alfaiataria aveia.",
+        "price": 318.4,
+        "listPrice": 398,
         "sizes": [
           "P",
           "M",
           "G",
           "GG",
-          "XG"
+          "XG",
+          "XXG"
         ],
         "checkedAt": "2026-11-26",
-        "productId": "28244"
+        "productId": "11586"
       },
       {
         "name": "Calça Linho Palma — Aveia",
