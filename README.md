@@ -51,3 +51,11 @@ Validado: 7 testes de busca, regressão do serviço de ofertas, sintaxe do build
 ## Retrato pessoal
 
 A foto fornecida pelo proprietário está em `assets/guilherme-moreira-v1.jpg`, preservada sem edições. O build incorpora os bytes ao Worker, que atende `/assets/guilherme-moreira-v1.jpg` como image/jpeg com cache versionado. A seção Sobre mim substitui o monograma pelo retrato com legenda e enquadramento via object-fit/object-position em desktop e celular. Verificados HTTP 200, igualdade dos bytes com o original, resposta HEAD e referência no HTML. Inspeção visual no navegador permanece indisponível.
+
+## Curadoria de looks — 26/11/2026
+
+A seção de inspirações reúne três looks completos (dia a dia, trabalho casual e fim de semana), com nove produtos exclusivos do catálogo público da Foxton. A consulta às páginas `/novidades-foxton` e `/calcados` em 26/11/2026 forneceu links canônicos, preços, composição e variantes disponíveis. Os preços registrados não incluem cupom adicional; a interface apresenta a data e pede a confirmação das condições na loja. Não existe atualização automática desta seleção editorial.
+
+As três imagens `assets/look-*-20261126.webp` são composições ilustrativas com IA feitas por um agente de edição a partir de fotos oficiais das peças. As fotos originais são exibidas nos detalhes de cada produto, com seus URLs de origem em `looks.json`. A calça Estivador Natural, a camisa Roman e os calçados não tinham fotos com modelo nas imagens disponibilizadas pelo catálogo consultado; foram usadas referências de produto. Cada look inclui todos os itens visíveis da combinação e oferece compra individual no site oficial, com os UTMs já utilizados pelo projeto.
+
+O build copia as imagens para o site estático e também as incorpora ao Worker para preservar os dois formatos de hospedagem. `look-details.css` define a apresentação dos cards de produto e das montagens. Validação: build, sintaxe do JavaScript e testes existentes; fluxo no navegador com filtros por ocasião e abertura dos três looks (3, 4 e 3 peças).

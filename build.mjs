@@ -11,15 +11,17 @@ const sorts=SEARCH_SORTS.map(o=>'<label class="facet-option"><input type="radio"
 const priceLabel=value=>Number(value).toLocaleString('pt-BR',{minimumFractionDigits:2,maximumFractionDigits:2});
 const dashboard=fs.readFileSync('dashboard.html','utf8').replace('SEARCH_FILTER_GROUPS',groups).replace('SEARCH_SORT_OPTIONS',sorts).replaceAll('PRICE_MIN_LABEL',priceLabel(PRICE_LIMITS.min)).replaceAll('PRICE_MAX_LABEL',priceLabel(PRICE_LIMITS.max)).replaceAll('PRICE_MIN',String(PRICE_LIMITS.min)).replaceAll('PRICE_MAX',String(PRICE_LIMITS.max));
 const dashboardScript=fs.readFileSync('filter-catalog.js','utf8').replace(/^export /gm,'')+'\n'+fs.readFileSync('search.js','utf8').replace(/^import .*;$/gm,'').replace(/^export /gm,'')+'\n'+fs.readFileSync('dashboard.js','utf8');
-let page=fs.readFileSync('page.html','utf8').replace('SEARCH_DASHBOARD',dashboard).replace('</style>',fs.readFileSync('motion.css','utf8')+'\n'+fs.readFileSync('dashboard.css','utf8')+'\n'+fs.readFileSync('daily-carousel.css','utf8')+'\n</style>').replace('</script></body>',dashboardScript+'\n'+fs.readFileSync('motion.js','utf8')+'\n'+fs.readFileSync('daily-carousel.js','utf8')+'\n</script></body>').replace('HERO_IMAGE',looks[0].main.image).replace('LOOKS_DATA',JSON.stringify(looks).replaceAll('<','\\u003c')).replace('YEAR',String(new Date().getFullYear()));
+let page=fs.readFileSync('page.html','utf8').replace('SEARCH_DASHBOARD',dashboard).replace('</style>',fs.readFileSync('look-details.css','utf8')+'\n'+fs.readFileSync('motion.css','utf8')+'\n'+fs.readFileSync('dashboard.css','utf8')+'\n'+fs.readFileSync('daily-carousel.css','utf8')+'\n</style>').replace('</script></body>',dashboardScript+'\n'+fs.readFileSync('motion.js','utf8')+'\n'+fs.readFileSync('daily-carousel.js','utf8')+'\n</script></body>').replace('HERO_IMAGE','https://foxton.vteximg.com.br/arquivos/ids/607002/705579_2119_2-CAMISA-ML-LINHO-LUMIAR.jpg?v=638779357531670000').replace('LOOKS_DATA',JSON.stringify(looks).replaceAll('<','\\u003c')).replace('YEAR',String(new Date().getFullYear()));
 for(const [name,svg] of Object.entries(icons))page=page.replaceAll('ICON_'+name,svg);
 fs.mkdirSync('dist/server',{recursive:true});
 const portrait=fs.readFileSync('assets/guilherme-moreira-v1.jpg.base64','utf8').trim();
 const workLook=fs.readFileSync('assets/look-trabalho-v1.webp');
-fs.writeFileSync('dist/server/index.js','const PORTRAIT_BASE64='+JSON.stringify(portrait)+';\nconst WORK_LOOK_BASE64='+JSON.stringify(workLook.toString('base64'))+';\nconst PAGE='+JSON.stringify(page)+';\n'+fs.readFileSync('daily-offers.js','utf8').replace(/^export /gm,'')+'\n'+fs.readFileSync('worker.js','utf8').replace(/^import .*;$/gm,''));
+const lookAssets=Object.fromEntries(fs.readdirSync('assets').filter(name=>/\.(webp|jpg|png)$/.test(name)).map(name=>['/assets/'+name,{body:fs.readFileSync('assets/'+name).toString('base64'),type:name.endsWith('.webp')?'image/webp':name.endsWith('.png')?'image/png':'image/jpeg'}]));
+fs.writeFileSync('dist/server/index.js','const LOOK_ASSETS='+JSON.stringify(lookAssets)+';\nconst PORTRAIT_BASE64='+JSON.stringify(portrait)+';\nconst WORK_LOOK_BASE64='+JSON.stringify(workLook.toString('base64'))+';\nconst PAGE='+JSON.stringify(page)+';\n'+fs.readFileSync('daily-offers.js','utf8').replace(/^export /gm,'')+'\n'+fs.readFileSync('worker.js','utf8').replace(/^import .*;$/gm,''));
 fs.writeFileSync('dist/index.html',page);
 fs.mkdirSync('dist/public/assets',{recursive:true});
 fs.writeFileSync('dist/public/index.html',page);
 fs.writeFileSync('dist/public/assets/guilherme-moreira-v1.jpg',Buffer.from(portrait,'base64'));
 fs.writeFileSync('dist/public/assets/look-trabalho-v1.webp',workLook);
+for(const name of fs.readdirSync('assets')){if(/\.(webp|jpg|png)$/.test(name))fs.copyFileSync('assets/'+name,'dist/public/assets/'+name);}
 fs.writeFileSync('dist/public/robots.txt','User-agent: *\nAllow: /\nDisallow: /api/');
