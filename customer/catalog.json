@@ -1,0 +1,274 @@
+[
+  {
+    "name": "Camiseta Malhão Over Shape — Off-white",
+    "url": "https://www.foxtonbrasil.com.br/camiseta-malhao-over-shape-off-white-7-11171-0024/p",
+    "image": "/assets/camiseta-2.jpg",
+    "sourceImage": "https://foxton.vtexassets.com/arquivos/ids/668566/711171_0024_2-TSHIRT-MALHAO-OVER-SHAPE.jpg?v=639283141212300000",
+    "color": "Off-white",
+    "composition": "100% Algodão - Gola: 97% Algodão 3% Elastano",
+    "description": "Malha de algodão com shape amplo: a base clara deixa a combinação leve.",
+    "price": 348,
+    "listPrice": 348,
+    "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "XG"
+    ],
+    "checkedAt": "2026-11-26",
+    "productId": "28250",
+    "id": "28250",
+    "category": "camisetas",
+    "occasions": [
+      "dia"
+    ],
+    "colorTags": [
+      "neutros",
+      "claros"
+    ],
+    "sizeGroup": null
+  },
+  {
+    "name": "Calça Algodão Estivador Natural — Natural",
+    "url": "https://www.foxtonbrasil.com.br/calca-algodao-estivador-natural-natural-7-11166-0149/p",
+    "image": "/assets/calca-dia-2.jpg",
+    "sourceImage": "https://foxton.vtexassets.com/arquivos/ids/646514/711166_0149_2-CALCA-ESTIVADOR-NATURAL.jpg?v=639195588503030000",
+    "color": "Natural",
+    "composition": "66% Algodão 23% Viscose 11% Linho /Forro Do Bolso: 100% Algodão",
+    "description": "Mistura de algodão, viscose e linho; equilibra a camiseta ampla com textura natural.",
+    "price": 718.4,
+    "listPrice": 898,
+    "sizes": [
+      "38",
+      "40",
+      "42",
+      "44",
+      "46"
+    ],
+    "checkedAt": "2026-11-26",
+    "productId": "28234",
+    "id": "28234",
+    "category": "calcas",
+    "occasions": [
+      "dia"
+    ],
+    "colorTags": [
+      "neutros",
+      "claros"
+    ],
+    "sizeGroup": null
+  },
+  {
+    "name": "Tênis Couro Foxton — Branco",
+    "url": "https://www.foxtonbrasil.com.br/tenis-couro-foxton-branco-7-08508-0001/p",
+    "image": "/assets/tenis-2.jpg",
+    "sourceImage": "https://foxton.vtexassets.com/arquivos/ids/580933/708508_0001_2-TENIS-COURO-FOXTON.jpg?v=638935416163470000",
+    "color": "Branco",
+    "composition": "Cabedal: 100% Couro / Ferradura: 100% Couro / Recorte Traseiro: 100% Camurça / Calcanheira: Poliuretano / Solado: 100% Tr",
+    "description": "Couro branco para finalizar o visual com uma linguagem casual.",
+    "price": 299,
+    "listPrice": 598,
+    "sizes": [
+      "40"
+    ],
+    "checkedAt": "2026-11-26",
+    "productId": "14401",
+    "id": "14401",
+    "category": "calcados",
+    "occasions": [
+      "trabalho",
+      "dia"
+    ],
+    "colorTags": [
+      "neutros",
+      "claros"
+    ],
+    "sizeGroup": null
+  },
+  {
+    "name": "Blazer Linho Palma — Aveia",
+    "url": "https://www.foxtonbrasil.com.br/blazer-linho-palma-aveia-7-10924-8213/p",
+    "image": "/assets/blazer-2.jpg",
+    "sourceImage": "https://foxton.vtexassets.com/arquivos/ids/651590/710924_8213_2-BLAZER-LINHO-PALMA.jpg?v=639250430299170000",
+    "color": "Aveia",
+    "composition": "37% Linho 30% Algodão 22% Poliéster 9% Rayon 2% Elastano Forro: 100% Poliéster Forro De Manga: 100% Poliéster Forro Do Bolso: 100% Poliéster",
+    "description": "Mistura com linho e elastano para alfaiataria casual.",
+    "price": 1118.4,
+    "listPrice": 1398,
+    "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "XG"
+    ],
+    "checkedAt": "2026-11-26",
+    "productId": "15978",
+    "id": "15978",
+    "category": "casacos",
+    "occasions": [
+      "trabalho"
+    ],
+    "colorTags": [
+      "neutros",
+      "claros"
+    ],
+    "sizeGroup": null
+  },
+  {
+    "name": "Camiseta Suedine Pima Classic — Preto",
+    "url": "https://www.foxtonbrasil.com.br/camiseta-suedine-pima-classic-preto-7-07271-0013/p",
+    "image": "/assets/suedine-preta-20261126.jpg",
+    "sourceImage": "https://foxton.vteximg.com.br/arquivos/ids/605871/707271_0013_1-TSHIRT-SUEDINE-PIMA-CLASSIC.jpg?v=638778421015370000",
+    "color": "Preto",
+    "composition": "100% Algodão",
+    "description": "T-shirt em algodão Pima, com toque liso e macio e gola redonda. A base preta contrasta com a alfaiataria aveia.",
+    "price": 318.4,
+    "listPrice": 398,
+    "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "XG",
+      "XXG"
+    ],
+    "checkedAt": "2026-11-26",
+    "productId": "11586",
+    "id": "11586",
+    "category": "camisetas",
+    "occasions": [
+      "trabalho"
+    ],
+    "colorTags": [
+      "neutros",
+      "escuros"
+    ],
+    "sizeGroup": null
+  },
+  {
+    "name": "Calça Linho Palma — Aveia",
+    "url": "https://www.foxtonbrasil.com.br/calca-linho-palma-aveia-7-08932-8213/p",
+    "image": "/assets/calca-trabalho-2.jpg",
+    "sourceImage": "https://foxton.vtexassets.com/arquivos/ids/620765/708932_8213_2-CALCA-LINHO-PALMA.jpg?v=639038369438200000",
+    "color": "Aveia",
+    "composition": "37% Linho 30% Algodão 22% Poliéster 9% Viscose 2% Elastano Forro Do Bolso: 95% Poliéster 5% Algodão",
+    "description": "A mesma cor aveia do blazer cria uma linha contínua e fácil de combinar.",
+    "price": 558.4,
+    "listPrice": 698,
+    "sizes": [
+      "38",
+      "40",
+      "42",
+      "46",
+      "48",
+      "44"
+    ],
+    "checkedAt": "2026-11-26",
+    "productId": "16033",
+    "id": "16033",
+    "category": "calcas",
+    "occasions": [
+      "trabalho"
+    ],
+    "colorTags": [
+      "neutros",
+      "claros"
+    ],
+    "sizeGroup": null
+  },
+  {
+    "name": "Camisa Manga Curta Tricot Linho Roman — Natural",
+    "url": "https://www.foxtonbrasil.com.br/camisa-manga-curta-tricot-linho-roman-natural-7-11453-0149/p",
+    "image": "/assets/camisa-fim-2.jpg",
+    "sourceImage": "https://foxton.vtexassets.com/arquivos/ids/646547/711453_0149_2-CAMISA-MANGA-CURTA-TRICOT-LINHO-ROMAN.jpg?v=639201780397030000",
+    "color": "Natural",
+    "composition": "85% Poliéster Pet 15% Linho",
+    "description": "Tricot com 15% de linho; a textura aberta dá personalidade à combinação.",
+    "price": 274,
+    "listPrice": 548,
+    "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "XG"
+    ],
+    "checkedAt": "2026-11-26",
+    "productId": "28239",
+    "id": "28239",
+    "category": "camisas",
+    "occasions": [
+      "fim"
+    ],
+    "colorTags": [
+      "neutros",
+      "claros"
+    ],
+    "sizeGroup": null
+  },
+  {
+    "name": "Short Linho Píer — Mogno",
+    "url": "https://www.foxtonbrasil.com.br/short-linho-pier-mogno-7-07469-00409/p",
+    "image": "/assets/short-2.jpg",
+    "sourceImage": "https://foxton.vtexassets.com/arquivos/ids/648826/707469_00409_2-SHORT-PURO-LINHO-PIER.jpg?v=639250396165670000",
+    "color": "Mogno",
+    "composition": "100% Linho /Forro Do Bolso: 63%poliéster 37%algodão",
+    "description": "Linho em tom mogno: o ponto de cor terroso do look.",
+    "price": 598,
+    "listPrice": 598,
+    "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "XG",
+      "XXG",
+      "XXXG"
+    ],
+    "checkedAt": "2026-11-26",
+    "productId": "22992",
+    "id": "22992",
+    "category": "bermudas",
+    "occasions": [
+      "fim"
+    ],
+    "colorTags": [
+      "neutros",
+      "terrosos"
+    ],
+    "sizeGroup": "top"
+  },
+  {
+    "name": "Sandália Terral — Mogno",
+    "url": "https://www.foxtonbrasil.com.br/sandalia-terral-mogno-7-10164-00409/p",
+    "image": "/assets/sandalia-2.jpg",
+    "sourceImage": "https://foxton.vtexassets.com/arquivos/ids/645543/710164_00409_2-SANDALIA-TERRAL.jpg?v=639172260674970000",
+    "color": "Mogno",
+    "composition": "100% Couro",
+    "description": "Couro em tom mogno, para acompanhar o short e manter a proposta descontraída.",
+    "price": 398.4,
+    "listPrice": 498,
+    "sizes": [
+      "39",
+      "40",
+      "41",
+      "42",
+      "43",
+      "44"
+    ],
+    "checkedAt": "2026-11-26",
+    "productId": "28254",
+    "id": "28254",
+    "category": "calcados",
+    "occasions": [
+      "fim"
+    ],
+    "colorTags": [
+      "neutros",
+      "terrosos"
+    ],
+    "sizeGroup": null
+  }
+]

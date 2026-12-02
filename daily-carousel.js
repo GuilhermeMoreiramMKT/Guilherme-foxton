@@ -16,7 +16,7 @@ for (const button of dailyControls) {
 function dailyCard(item) {
   const link = document.createElement('a');
   link.className = 'daily-card';
-  link.href = shop(item.href);
+  link.href = wa('Olá, Guilherme! Quero experimentar '+item.name+' na loja. Pode confirmar preço e disponibilidade?');
   link.target = '_blank';
   link.rel = 'noopener noreferrer';
 
@@ -53,6 +53,7 @@ async function renderDailyOffers() {
 }
 
 async function refreshOfferSections() {
+  if (!document.querySelector('#offers-disclosure')?.open) return;
   const today = brazilDate.format(Date.now());
   if (offersLoading || today === lastOffersDay || Date.now() < offersRetryAt) return;
   offersLoading = true;
@@ -82,3 +83,5 @@ setInterval(refreshOfferSections, 60000);
 document.addEventListener('visibilitychange', () => {
   if (!document.hidden) refreshOfferSections();
 });
+
+document.querySelector('#offers-disclosure')?.addEventListener('toggle',()=>{if(document.querySelector('#offers-disclosure').open)refreshOfferSections();});
